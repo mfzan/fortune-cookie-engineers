@@ -14,7 +14,7 @@ os.umask(0o022)
 
 FORTUNE = (
     "You will meet a tall, dark stranger: "
-    "he is the on-call engineer, and he is you at 3am."
+    "the on-call engineer. It is you, at 3am."
 )
 
 MAX_CHARS = 120
